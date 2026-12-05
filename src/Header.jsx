@@ -5,7 +5,8 @@ return (
 
 <header className="header">
 <div className="logo">
-    <img src="swiggy_logo_white.avif"></img>
+    {/* <img src="https://www.swiggy.com/corporate/wp-content/uploads/2026/06/Swiggy-orange-1-1-1-150x150.png"></img> */}
+    <h3>Food Corner</h3>
     
 </div>
 
