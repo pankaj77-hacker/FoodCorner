@@ -1,10 +1,11 @@
 
-
 import Header from './Header'
 import "./Header.css";
 import Card from './Card';
 import "./App.css";
-function App() {
+import{Routes, Route} from "react-router";
+
+function Home() {
  
 
   return (
@@ -34,5 +35,42 @@ Alpha 2" />
   )
 }
 
+function About(){
+   return<> <Header /><h1>About Resturants</h1></>
+}
+
+
+function Offers (){
+   return<>  <Header /><h1> our Offers</h1></>
+}
+
+
+function Help (){
+   return<> <Header /><h1> Help and support</h1></>
+}
+
+function Login (){
+   return<> <Header /><h1> sign In</h1></>
+}
+
+function App (){
+   return(
+      <>
+      
+        <Routes>
+         <Route path="/" element={<Home/>} />
+
+    <Route path="/about" element={<About/>} />
+    <Route path="/offers" element={<Offers/>} />
+
+    <Route path="/help" element={<Help/>} />
+     <Route path="/login" element={<Login/>} />
+
+         </Routes>
+          </>
+   
+   )
+   
+}
 
 export default App;

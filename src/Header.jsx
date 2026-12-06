@@ -1,3 +1,4 @@
+import {Link} from "react-router";
 function Header()
     {
 
@@ -5,19 +6,19 @@ return (
 
 <header className="header">
 <div className="logo">
-    {/* <img src="https://www.swiggy.com/corporate/wp-content/uploads/2026/06/Swiggy-orange-1-1-1-150x150.png"></img> */}
+    <img src=""></img>
     <h3>Food Corner</h3>
     
 </div>
 
 
-  <nav className="nav">
-        <a href="/">FoodCorner corporate</a>
-        <a href="/about">Search</a>
-        <a href="/services">Offers</a>
-        <a href="/contact">Help</a>
-        <a href="/contact">Sign in</a>
-      </nav>
+  <ul className="nav">
+        <li> <Link to="/">Home</Link></li>
+        <li> <Link to="/about">About</Link></li>
+        <li> <Link to="/offers">Offers</Link></li>
+        <li> <Link to="/help">Help</Link></li>
+        <li> <Link to="/login">Sign in</Link></li>
+      </ul>
 
 
 </header>
@@ -28,5 +29,5 @@ return (
 
 
 
-
+ 
  export default Header;   
