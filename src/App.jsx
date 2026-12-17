@@ -37,11 +37,13 @@ function Home() {
     src={`https://media-assets.swiggy.com/swiggy/image/upload/${resturant.info?.cloudinaryImageId}`}
     alt={resturant.info.name || "Restaurant"}
     
+    
   />)}
 
   <h2>{resturant.info?.name}</h2>
 
   <p>⭐ {resturant.info?.avgRating}</p>
+  <button className='btn'>View Menu</button>
 </div>
 ))}
   
