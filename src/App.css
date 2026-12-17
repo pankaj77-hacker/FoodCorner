@@ -61,4 +61,24 @@
 
 
 
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
 
+}
+
+.nav li a{
+    display: flex;
+    align-items:center ;
+    gap: 8px;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.nav li a:over{
+    color: orangered;
+
+}

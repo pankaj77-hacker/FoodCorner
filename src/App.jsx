@@ -71,6 +71,11 @@ function Login() {
   return <><Header /><h1>Sign In</h1></>;
 }
 
+
+function Search() {
+  return <><Header /><h1>Search</h1></>;
+}
+
 function App() {
   return (
     <Routes>
@@ -79,6 +84,7 @@ function App() {
       <Route path="/offers" element={<Offers />} />
       <Route path="/help" element={<Help />} />
       <Route path="/login" element={<Login />} />
+       <Route path="/Search" element={<Search />} />
     </Routes>
   );
 }
