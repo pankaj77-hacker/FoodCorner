@@ -29,7 +29,10 @@ function Home() {
   return (
     <>
       <Header />
+
+        <h1 className='h1'>Top Resturant  chains in Noida 1</h1>
 <div className="resturant-container">
+
 {restaurant.map((resturant) => (
   <div className='resturant-card' key = {resturant.info.id}>
     {resturant.info?.cloudinaryImageId &&(
